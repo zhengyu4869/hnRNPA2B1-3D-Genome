@@ -1,0 +1,11 @@
+python plot_compartment_rescaled_cis_pileup.py \
+  --samples samples.tsv \
+  --out AA_BB_cis_rescaled.svg \
+  --weak-abs-e1-quantile 0.1 \
+  --min-domain-bins 3 \
+  --min-gap-bp 0 \
+  --flank-frac 1.0 \
+  --out-size 51 \
+  --max-pairs-per-group 50000 \
+  --vmin 0.5 \
+  --vmax 2.0
